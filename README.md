@@ -16,15 +16,15 @@ Technical notes and post-competition writeups for **[BackdoorCTF 2026](https://c
 
 ### Breakdown by Category
 
-| Category | Solved | Points | Highlights |
+| Category | Solved | Points | Highlights (with Global Solves / 1,366 teams) |
 |---|---:|---:|---|
-| **Pwn** | **4 / 4 (100%)** | 1,284 | Full clear (`sstvDecoder`, `waypoint`, `Chronicle`, `Muscleman`) |
-| **Rev** | **4 / 4 (100%)** | 1,457 | Full clear (`Real Mario`, `Understand The Flow`, `fun-n-games`, `tetris`) |
-| **Web** | **5 / 6** | 2,376 | `Cache Out!`, `Gift Wrapper`, `WrapVault`, `SnipStash`, `Clearloom` |
-| **Crypto** | **5 / 6** | 2,057 | `matcha, mistki & marx`, `Your Year in Fraud`, `Silicon Wrapped`, `Non-Aligned Resonance`, `Chainvote` |
-| **Misc** | **6 / 7** | 1,734 | `Nameplate`, `NO HO HO`, `Out of Scope`, `Dependency Hell`, `couch potato`, `Welcome` |
-| **Forensics** | **1 / 3** | 435 | `Up to Date` |
-| **Total** | **25 / 30** | **9,343** | Unsolved at close: `Drinks`, `unWrapped`, `Formforge`, `Dead Ringer 1`, `Dead Ringer 2` |
+| **Pwn** | **4 / 4 (100%)** | 1,284 | Full clear: `sstvDecoder` (129 solves), `waypoint` (169), `Chronicle` (342), `Muscleman` (475) |
+| **Rev** | **4 / 4 (100%)** | 1,457 | Full clear: `Real Mario` (151 solves), `Understand The Flow` (211), `fun-n-games` (288), `tetris` (357) |
+| **Web** | **5 / 6** | 2,376 | `Cache Out!` (**63 solves**), `Gift Wrapper` (**91**), `WrapVault` (116), `SnipStash` (119), `Clearloom` (157) |
+| **Crypto** | **5 / 6** | 2,057 | `matcha, mistki & marx` (**76 solves**), `Your Year in Fraud` (132), `Silicon Wrapped` (157), `Non-Aligned Resonance` (215), `Chainvote` (365) |
+| **Misc** | **6 / 7** | 1,734 | `Nameplate` (**104 solves**), `NO HO HO` (178), `Out of Scope` (236), `Dependency Hell` (375), `couch potato` (520), `Welcome` (969) |
+| **Forensics** | **1 / 3** | 435 | `Up to Date` (183 solves) |
+| **Total** | **25 / 30** | **9,343** | Unsolved at close: `Drinks` (111), `unWrapped` (59), `Formforge` (227), `Dead Ringer 1` (68), `Dead Ringer 2` (31) |
 
 ## Detailed Writeups
 
